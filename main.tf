@@ -6,5 +6,5 @@ resource "vault_mount" "secret-mounts" {
     version = "2"
     type    = "kv-v2"
   }
-  description = "roboshop-dev"
+  description = each.value["description"]
 }
