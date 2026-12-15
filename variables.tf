@@ -68,6 +68,19 @@ variable "secrets"{
 
       }
     }
+    payment = {
+      secret_mount = "roboshop-dev"
+      kv = {
+        CART_HOST     = "cart-dev.gdevops72.com",
+        CART_PORT = 8080,
+        USER_HOST     = "user-dev.gdevops72.com",
+        USER_PORT = 8080,
+        AMQP_HOST    = "rabbitmq-dev.gdevops72.com",
+        AMQP_USER = "roboshop",
+        AMQP_PASS    = "roboshop123"
+
+
+
 
   }
 }
