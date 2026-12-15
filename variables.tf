@@ -27,14 +27,17 @@ variable "secrets"{
         SHIPPING_URl  = "http://shipping-dev.gdevops72.com:8080/cities/"
         SHIPPING_URl  = "http://shipping-dev.gdevops72.com:8080/cities/"
         PAYMENT_URl   = "http://payment-dev.gdevops72.com:8080/"
-}}
+      }
+    }
     catalogue = {
       secret_mount = "roboshop-dev"
       kv = {
         MONGO = true
         MONGO_URL      = "mongodb://mongodb-dev.gdevops72.com:27017/catalogue"
-      }}
+      }
+    }
 
 
 
-  } }
+  }
+}
