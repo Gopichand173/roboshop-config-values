@@ -36,6 +36,14 @@ variable "secrets"{
         MONGO_URL      = "mongodb://mongodb-dev.gdevops72.com:27017/catalogue"
       }
     }
+    user = {
+      secret_mount = "roboshop-dev"
+      kv = {
+        MONGO = true
+        REDIS_URL = "redis://redis-dev.gdevops72.com:6379"
+        MONGO_URL      = "mongodb://mongodb-dev.gdevops72.com:27017/"
+      }
+    }
 
 
 
