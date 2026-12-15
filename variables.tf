@@ -5,7 +5,9 @@ variable "secret-mounts"{
     roboshop-dev = {
       description = "roboshop project dev secrets"
     }
-
+    roboshop-infra = {
+      description = "Roboshop project dev secrets"
+    }
   }
 }
 variable "secrets"{
@@ -81,6 +83,13 @@ variable "secrets"{
 
 
 
+      }
+    }
+    ssh = {
+      secret_mount = "roboshop-infra"
+      kv = {
+        username     = "ec2-user",
+        password     = "DevOps321"
       }
     }
 
