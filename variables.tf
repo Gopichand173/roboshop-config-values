@@ -14,25 +14,25 @@ variable "secrets"{
       secret_mount = "roboshop-dev"
       kv = {
         REDIS_HOST = "redis-dev.gdevops72.com",
-        CATALOGUE_HOST = "catalogue-dev.gdevops72.com"
+        CATALOGUE_HOST = "catalogue-dev.gdevops72.com",
         CATALOGUE_PORT = 8080
       }
     }
     frontend = {
       secret_mount = "roboshop-dev"
       kv = {
-        CATALOGUE_URl = "http://catalogue-dev.gdevops72.com:8080/"
-        USER_URl      = "http://user-dev.gdevops72.com:8080/"
-        CART_URl      = "http://cart-dev.gdevops72.com:8080/"
-        SHIPPING_URl  = "http://shipping-dev.gdevops72.com:8080/"
-        SHIPPING_URl  = "http://shipping-dev.gdevops72.com:8080/"
+        CATALOGUE_URl = "http://catalogue-dev.gdevops72.com:8080/",
+        USER_URl      = "http://user-dev.gdevops72.com:8080/",
+        CART_URl      = "http://cart-dev.gdevops72.com:8080/",
+        SHIPPING_URl  = "http://shipping-dev.gdevops72.com:8080/",
+        SHIPPING_URl  = "http://shipping-dev.gdevops72.com:8080/",
         PAYMENT_URl   = "http://payment-dev.gdevops72.com:8080/"
       }
     }
     catalogue = {
       secret_mount = "roboshop-dev"
       kv = {
-        MONGO = "true"
+        MONGO = "true",
         MONGO_URL      = "mongodb://mongodb-dev.gdevops72.com:27017/catalogue"
       }
     }
@@ -40,7 +40,7 @@ variable "secrets"{
       secret_mount = "roboshop-dev"
       kv = {
         MONGO = "true"
-        REDIS_URL = "redis://redis-dev.gdevops72.com:6379"
+        REDIS_URL = "redis://redis-dev.gdevops72.com:6379",
         MONGO_URL      = "mongodb://mongodb-dev.gdevops72.com:27017/users"
       }
     }
@@ -54,10 +54,20 @@ variable "secrets"{
     rabbitmq = {
        secret_mount = "roboshop-dev"
        kv = {
-         ROOT_PASSWORD = "roboshop123"
+         APP_USER     = "roboshop",
+         APP_PASSWORD = "roboshop123"
   }
 }
+    shipping = {
+      secret_mount = "roboshop-dev"
+      kv = {
+        CART_ENDPOINT = "cart-dev.gdevops72.com:8080",
+        DB_HOST = "mysql-dev.gdevops72.com",
+        DB_USER = "root",
+        DB_PASS= "RoboShop@1",
 
+      }
+    }
 
   }
 }
