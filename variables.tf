@@ -51,6 +51,13 @@ variable "secrets"{
         ROOT_PASSWORD = "RoboShop@1"
       }
     }
+    rabbitmq = {
+       secret_mount = "roboshop-dev"
+       kv = {
+         ROOT_PASSWORD = "roboshop123"
+  }
+}
+
 
   }
 }
