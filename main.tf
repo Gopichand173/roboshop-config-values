@@ -10,6 +10,7 @@ resource "vault_mount" "secret-mounts" {
 }
 
 resource "vault_kv_secret_v2" "secrets" {
+  depends_on          = [vault_mount.secret-mounts]
   for_each            = var.secrets
   mount               = vault_mount.secret-mounts[each.value.secret_mount].path
   name                = each.key
