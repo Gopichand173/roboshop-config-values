@@ -45,7 +45,12 @@ variable "secrets"{
       }
     }
 
-
+    mysql = {
+      secret_mount = "roboshop-dev"
+      kv = {
+        ROOT_PASSWORD = "RoboShop@1"
+      }
+    }
 
   }
 }
