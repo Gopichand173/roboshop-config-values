@@ -24,24 +24,24 @@ variable "secrets"{
         CATALOGUE_URl = "http://catalogue-dev.gdevops72.com:8080/"
         USER_URl      = "http://user-dev.gdevops72.com:8080/"
         CART_URl      = "http://cart-dev.gdevops72.com:8080/"
-        SHIPPING_URl  = "http://shipping-dev.gdevops72.com:8080/cities/"
-        SHIPPING_URl  = "http://shipping-dev.gdevops72.com:8080/cities/"
+        SHIPPING_URl  = "http://shipping-dev.gdevops72.com:8080/"
+        SHIPPING_URl  = "http://shipping-dev.gdevops72.com:8080/"
         PAYMENT_URl   = "http://payment-dev.gdevops72.com:8080/"
       }
     }
     catalogue = {
       secret_mount = "roboshop-dev"
       kv = {
-        MONGO = true
+        MONGO = "true"
         MONGO_URL      = "mongodb://mongodb-dev.gdevops72.com:27017/catalogue"
       }
     }
     user = {
       secret_mount = "roboshop-dev"
       kv = {
-        MONGO = true
+        MONGO = "true"
         REDIS_URL = "redis://redis-dev.gdevops72.com:6379"
-        MONGO_URL      = "mongodb://mongodb-dev.gdevops72.com:27017/"
+        MONGO_URL      = "mongodb://mongodb-dev.gdevops72.com:27017/users"
       }
     }
 
