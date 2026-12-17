@@ -17,7 +17,7 @@ variable "secrets"{
       kv = {
         REDIS_HOST = "redis-dev.gdevops72.com",
         CATALOGUE_HOST = "catalogue-dev.gdevops72.com",
-        CATALOGUE_PORT = 8080
+        CATALOGUE_PORT = "8080"
       }
     }
     frontend = {
@@ -88,12 +88,12 @@ variable "secrets"{
     payment = {
       secret_mount = "roboshop-dev"
       kv = {
-        CART_HOST     = "cart-dev.gdevops72.com",
-        CART_PORT = 8080,
-        USER_HOST     = "user-dev.gdevops72.com",
-        USER_PORT = 8080,
-        AMQP_HOST    = "rabbitmq-dev.gdevops72.com",
-        AMQP_USER = "roboshop",
+        CART_HOST     = "cart-dev.gdevops72.com"
+        CART_PORT = "8080"
+        USER_HOST     = "user-dev.gdevops72.com"
+        USER_PORT = "8080"
+        AMQP_HOST    = "rabbitmq-dev.gdevops72.com"
+        AMQP_USER = "roboshop"
         AMQP_PASS    = "roboshop123"
 
 
