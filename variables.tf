@@ -29,6 +29,16 @@ variable "secrets"{
         SHIPPING_URl  = "http://shipping-dev.gdevops72.com:8080/",
         SHIPPING_URl  = "http://shipping-dev.gdevops72.com:8080/",
         PAYMENT_URl   = "http://payment-dev.gdevops72.com:8080/"
+        CATALOGUE_HOST= "catalogue-dev.gdevops72.com"
+        CATALOGUE_PORT= "8080"
+        USER_HOST= "user-dev.gdevops72.com"
+        USER_PORT= "8080"
+        CART_HOST= "cart-dev.gdevops72.com"
+        CART_PORT= "8080"
+        SHIPPING_HOST= "shipping-dev.gdevops72.com"
+        SHIPPING_PORT= "8080"
+        PAYMENT_HOST= "payment-dev.gdevops72.com"
+        PAYMENT_PORT= "8080"
       }
     }
     catalogue = {
