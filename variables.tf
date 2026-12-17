@@ -83,7 +83,7 @@ variable "secrets"{
         DB_USER = "root"
         DB_PASS= "RoboShop@1"
         APP_GIT_URL = "https://github.com/roboshop-devops-project-v3/shipping"
-        SCHEMA_FILE = "db/{{ item }}.sql"
+        DB_TYPE = "mysql"
 
 
       }
